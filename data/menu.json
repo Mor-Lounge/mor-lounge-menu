@@ -754,7 +754,7 @@
   {
     "Kategori": "Soğuk Kahveler",
     "Ürün Adı": "Ice Latte",
-    "Fiyat": 340,
+    "Fiyat": 290,
     "Açıklama": "",
     "Görsel URL": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/ice_latte.webp",
     "CategoryImg": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/soguk_kahveler.webp"
@@ -1090,7 +1090,7 @@
   {
     "Kategori": "Soğuk Kahveler",
     "Ürün Adı": "Ice Latte Karamel",
-    "Fiyat": 300,
+    "Fiyat": 320,
     "Açıklama": "",
     "Görsel URL": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/ice_latte_karamel.webp",
     "CategoryImg": ""
@@ -1098,7 +1098,7 @@
   {
     "Kategori": "Soğuk Kahveler",
     "Ürün Adı": "Ice Mocha",
-    "Fiyat": 300,
+    "Fiyat": 320,
     "Açıklama": "",
     "Görsel URL": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/ice_mocha.webp",
     "CategoryImg": ""
@@ -1106,7 +1106,7 @@
   {
     "Kategori": "Soğuk Kahveler",
     "Ürün Adı": "Ice White Mocha",
-    "Fiyat": 300,
+    "Fiyat": 320,
     "Açıklama": "",
     "Görsel URL": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/ice_white_mocha.webp",
     "CategoryImg": ""
@@ -1122,7 +1122,7 @@
   {
     "Kategori": "Soğuk Kahveler",
     "Ürün Adı": "Ice Cappucino",
-    "Fiyat": 300,
+    "Fiyat": 320,
     "Açıklama": "",
     "Görsel URL": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/ice_cappuccino.webp",
     "CategoryImg": ""
@@ -1130,7 +1130,7 @@
   {
     "Kategori": "Soğuk Kahveler",
     "Ürün Adı": "Vanilyalı Frappe",
-    "Fiyat": 300,
+    "Fiyat": 320,
     "Açıklama": "",
     "Görsel URL": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/vanillia_frappe.webp",
     "CategoryImg": ""
@@ -1138,7 +1138,7 @@
   {
     "Kategori": "Soğuk Kahveler",
     "Ürün Adı": "Karamelli Frappe",
-    "Fiyat": 300,
+    "Fiyat": 320,
     "Açıklama": "",
     "Görsel URL": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/karamelli_frappe.webp",
     "CategoryImg": ""
@@ -1146,7 +1146,7 @@
   {
     "Kategori": "Soğuk Kahveler",
     "Ürün Adı": "Çikolatalı Frappe",
-    "Fiyat": 300,
+    "Fiyat": 320,
     "Açıklama": "",
     "Görsel URL": "https://cdn.jsdelivr.net/gh/Mor-Lounge/mor-lounge-menu/images/cikolataliii_frappe.webp",
     "CategoryImg": ""
